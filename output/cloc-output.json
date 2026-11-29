@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 9.65598201751709,
-  "n_files"            : 7214,
-  "n_lines"            : 1949706,
-  "files_per_second"   : 747.101639886337,
-  "lines_per_second"   : 201916.904615502,
+  "elapsed_seconds"    : 12.6368000507355,
+  "n_files"            : 7221,
+  "n_lines"            : 1950348,
+  "files_per_second"   : 571.426308164125,
+  "lines_per_second"   : 154338.756027598,
   "report_file"        : "../output/cloc-output.json"},
 "JavaScript" :{
   "nFiles": 934,
@@ -28,10 +28,10 @@
   "comment": 0,
   "code": 69539},
 "Java" :{
-  "nFiles": 1205,
-  "blank": 12198,
-  "comment": 2785,
-  "code": 66574},
+  "nFiles": 1213,
+  "blank": 12285,
+  "comment": 3248,
+  "code": 66676},
 "Python" :{
   "nFiles": 99,
   "blank": 5067,
@@ -64,19 +64,19 @@
   "code": 3379},
 "Gradle" :{
   "nFiles": 62,
-  "blank": 491,
-  "comment": 216,
-  "code": 2834},
+  "blank": 493,
+  "comment": 205,
+  "code": 2841},
 "USS" :{
   "nFiles": 22,
   "blank": 616,
   "comment": 385,
   "code": 1851},
 "Bourne Shell" :{
-  "nFiles": 40,
-  "blank": 375,
+  "nFiles": 39,
+  "blank": 372,
   "comment": 1144,
-  "code": 1632},
+  "code": 1627},
 "DOS Batch" :{
   "nFiles": 33,
   "blank": 258,
@@ -183,7 +183,7 @@
   "comment": 0,
   "code": 6},
 "SUM": {
-  "blank": 146165,
-  "comment": 294331,
-  "code": 1509210,
-  "nFiles": 7214} }
+  "blank": 146251,
+  "comment": 294783,
+  "code": 1509314,
+  "nFiles": 7221} }
