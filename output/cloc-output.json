@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 11.9662480354309,
-  "n_files"            : 7221,
-  "n_lines"            : 1950348,
-  "files_per_second"   : 603.447294308067,
-  "lines_per_second"   : 162987.428826914,
+  "elapsed_seconds"    : 5.98948287963867,
+  "n_files"            : 7228,
+  "n_lines"            : 1951643,
+  "files_per_second"   : 1206.78197855305,
+  "lines_per_second"   : 325844.991833041,
   "report_file"        : "../output/cloc-output.json"},
 "JavaScript" :{
   "nFiles": 934,
@@ -28,10 +28,10 @@
   "comment": 0,
   "code": 69539},
 "Java" :{
-  "nFiles": 1213,
-  "blank": 12285,
-  "comment": 3248,
-  "code": 66676},
+  "nFiles": 1221,
+  "blank": 12463,
+  "comment": 4081,
+  "code": 67207},
 "Python" :{
   "nFiles": 99,
   "blank": 5067,
@@ -53,35 +53,35 @@
   "comment": 237,
   "code": 9742},
 "C++" :{
-  "nFiles": 20,
-  "blank": 736,
+  "nFiles": 21,
+  "blank": 739,
   "comment": 266,
-  "code": 3631},
+  "code": 3649},
 "MSBuild script" :{
   "nFiles": 5,
   "blank": 0,
   "comment": 3,
   "code": 3379},
 "Gradle" :{
-  "nFiles": 62,
-  "blank": 493,
-  "comment": 205,
-  "code": 2841},
+  "nFiles": 60,
+  "blank": 474,
+  "comment": 206,
+  "code": 2804},
 "USS" :{
   "nFiles": 22,
   "blank": 616,
   "comment": 385,
   "code": 1851},
 "Bourne Shell" :{
-  "nFiles": 39,
-  "blank": 372,
-  "comment": 1144,
-  "code": 1627},
+  "nFiles": 38,
+  "blank": 344,
+  "comment": 1026,
+  "code": 1522},
 "DOS Batch" :{
   "nFiles": 33,
-  "blank": 258,
-  "comment": 21,
-  "code": 996},
+  "blank": 256,
+  "comment": 39,
+  "code": 998},
 "PO File" :{
   "nFiles": 1,
   "blank": 456,
@@ -148,10 +148,10 @@
   "comment": 0,
   "code": 69},
 "CMake" :{
-  "nFiles": 4,
-  "blank": 11,
+  "nFiles": 5,
+  "blank": 15,
   "comment": 2,
-  "code": 48},
+  "code": 64},
 "Godot Scene" :{
   "nFiles": 3,
   "blank": 14,
@@ -183,7 +183,7 @@
   "comment": 0,
   "code": 6},
 "SUM": {
-  "blank": 146251,
-  "comment": 294783,
-  "code": 1509314,
-  "nFiles": 7221} }
+  "blank": 146387,
+  "comment": 295517,
+  "code": 1509739,
+  "nFiles": 7228} }

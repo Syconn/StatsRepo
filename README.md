@@ -5,10 +5,10 @@
 JavaScript   --> 766,695 lines
 C#           --> 395,289 lines
 TypeScript   --> 127,682 lines
-Java         --> 66,676 lines
-C++          --> 3,631 lines
+Java         --> 67,207 lines
+C++          --> 3,649 lines
 C            --> 138 lines
-Others       --> 149,203 lines
+Others       --> 149,079 lines
 
-[ TOTAL LINES OF CODE: 1,509,314 ]
+[ TOTAL LINES OF CODE: 1,509,739 ]
 ```
